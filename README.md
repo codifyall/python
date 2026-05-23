@@ -1,2 +1,2 @@
 # python
-Taking Self Study Python Class
+Taking Self-Study Python Class
